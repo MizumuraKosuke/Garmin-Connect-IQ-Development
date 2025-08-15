@@ -1,5 +1,12 @@
 #!/bin/bash
 
+# 開発サーバー起動・初回ビルド・実行
+echo "🚀 Starting development server..."
+./dev.sh
+echo "🔨 Initial build & run..."
+./build.sh --run
+
+echo ""
 echo "👀 Watching for file changes..."
 echo "   Press Ctrl+C to stop"
 echo ""

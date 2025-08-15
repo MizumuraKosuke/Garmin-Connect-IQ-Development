@@ -6,7 +6,8 @@ dev:
 build:
 	@./build.sh
 
-run: build
+run:
+	@./dev.sh
 	@./build.sh --run
 
 debug:

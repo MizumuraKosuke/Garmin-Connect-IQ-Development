@@ -27,21 +27,23 @@ brew install fswatch
 ### 通常開発
 
 ```bash
-make build      # ビルドのみ
-make run        # ビルド・実行
-make watch      # ファイル監視・自動ビルド（推奨）
+make watch      # 開発サーバー起動・ファイル監視・自動ビルド（推奨）
 ```
 
-### デバッグ・トラブル時
+### その他コマンド
 
 ```bash
-make debug      # デバッグビルド
-make clean      # クリーンアップ
+make run        # 開発サーバー起動・ビルド・実行（一度だけ実行したい時）
+make dev        # 開発サーバーのみ（シミュレーター起動・初回ビルド）
+make build      # ビルドのみ（実行せずファイル生成のみ確認したい時）
+make debug      # デバッグビルド（エラー調査・詳細ログが必要な時）
+make clean      # クリーンアップ（ビルドエラー・キャッシュ問題の時）
 ```
 
 ### 直接実行（高速）
 
 ```bash
+./dev.sh        # 開発サーバー
 ./build.sh      # 高速ビルド
 ./build.sh --run # ビルド・実行
 ./debug.sh      # デバッグ
