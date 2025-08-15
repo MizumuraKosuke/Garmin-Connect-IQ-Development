@@ -1,0 +1,42 @@
+# Build outputs
+bin/
+*.prg
+*.iq
+*.debug.xml
+
+# Debug files
+debug.log
+*.log
+
+# IDE files
+.vscode/settings.json
+.vscode/launch.json
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Developer key (keep local only)
+developer_key*
+
+# SDK downloads
+*.dmg
+*.zip
+
+# Node modules (if using web tools)
+node_modules/
+
+# Compiled files
+*.class
+*.jar
+
+# Cache directories
+.cache/
+temp/
