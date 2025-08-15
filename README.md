@@ -2,7 +2,7 @@
 
 シンプルなGarmin WatchFace/App開発環境です。
 
-## クイックスタート
+## 初回セットアップ（一度のみ）
 
 ```bash
 # 1. SDK インストール
@@ -15,21 +15,31 @@ code --install-extension garmin.monkey-c
 # 3. 開発者キー生成
 # VS Codeのコマンドパレット (Cmd+Shift+P) → "Monkey C: Generate a Developer Key"
 
-# 4. 開発開始
-make setup && make dev
+# 4. スクリプト実行権限設定
+make setup
+
+# 5. ファイル監視ツール（推奨）
+brew install fswatch
 ```
 
-## 日常の開発コマンド
+## 毎回実行するコマンド
+
+### 通常開発
 
 ```bash
-make build      # ビルド
+make build      # ビルドのみ
 make run        # ビルド・実行
+make watch      # ファイル監視・自動ビルド（推奨）
+```
+
+### デバッグ・トラブル時
+
+```bash
 make debug      # デバッグビルド
-make watch      # ファイル監視・自動ビルド
 make clean      # クリーンアップ
 ```
 
-または直接実行:
+### 直接実行（高速）
 
 ```bash
 ./build.sh      # 高速ビルド
@@ -42,28 +52,6 @@ make clean      # クリーンアップ
 
 - **Cmd+Shift+B**: ビルド・実行
 - **Cmd+Shift+D**: デバッグ
-
-## プロジェクト構造
-
-```
-garmin-app/
-├── source/              # Monkey Cソースコード
-├── resources/           # 文字列、画像、レイアウト
-├── manifest.xml         # アプリ設定
-├── monkey.jungle        # プロジェクト設定
-├── developer_key        # 開発者キー
-├── build.sh            # ビルドスクリプト
-├── dev.sh              # 開発サーバー
-└── .vscode/            # VS Code設定
-```
-
-## ファイル監視
-
-```bash
-# 自動リビルド（推奨）
-brew install fswatch
-make watch
-```
 
 ## トラブルシューティング
 
